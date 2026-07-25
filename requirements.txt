@@ -1,0 +1,6 @@
+torch
+transformers
+gradio
+accelerate
+huggingface_hub<1.0
+sentencepiece
